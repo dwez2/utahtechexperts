@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="An interactive midterm paper about Cambridge Analytica, privacy notices, and political profiling.">
   <meta name="author" content="Erika Hernandez">
-  <title>Cambridge Analytica Midterm | Erika Hernandez</title>
+  <title>Cambridge Analytica | INFA 702 Data Privacy Midterm | Erika Hernandez</title>
   <link rel="icon" href="images/phd-research-icon.png" type="images/">
   <style>
     :root{--bg:#050714;--deep:#0b1027;--panel:#121735;--violet:#825cff;--lav:#b9a7ff;--coral:#ff6b7a;--ice:#d7e6ff;--white:#f7f9ff;--muted:#9daac5;--line:rgba(185,167,255,.2);--footer:66px;--ease:cubic-bezier(.22,1,.36,1)}
@@ -41,6 +41,59 @@
     @media(max-width:900px){.five-grid,.incident-layout,.notice-layout,.loop-wrap,.reflection,.pdf-layout{grid-template-columns:1fr}.five{font-size:10rem}.ledger,.fault-lines,.clarity,.profile-window{grid-template-columns:1fr}.ledger article+article,.profile-window>div+div{border-left:0;border-top:1px solid var(--line)}.media-grid{grid-template-columns:1fr 1fr}.pdf-layout{height:auto}.pdf-frame{height:66svh}.pdf-side{min-height:260px}.source{display:none}}
     @media(max-width:650px){:root{--footer:72px}.scene{align-items:flex-start;padding:90px 22px calc(var(--footer) + 30px);min-height:auto}.hero{min-height:100svh}.hero-art{inset:0 0 0 20%;opacity:.6}.hero-copy{width:100%}h1{font-size:4.2rem}.evidence,.media-grid{grid-template-columns:1fr}.notice-notes article,.case{grid-template-columns:1fr}.case time{margin-bottom:-14px}.refs{columns:1}.footer{grid-template-columns:1fr auto;padding:0 18px}.footer-course{display:none}.loop{width:270px}.drawer{grid-template-columns:1fr}.drawer-panel{grid-column:1}.topbar{padding:15px 18px}}
     @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+    #cover { padding-bottom: calc(var(--footer) + 82px); }
+    .portfolio-ticker {
+      position: absolute;
+      z-index: 5;
+      inset: auto 0 calc(var(--footer) + 3px);
+      color: var(--ice);
+    }
+    .portfolio-ticker summary {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 11px clamp(18px, 3vw, 48px);
+      border-top: 1px solid var(--line);
+      background: rgba(5, 7, 20, .94);
+      cursor: pointer;
+      list-style: none;
+    }
+    .portfolio-ticker summary::-webkit-details-marker { display: none; }
+    .portfolio-ticker summary:focus-visible,
+    .portfolio-ticker__body:focus-visible {
+      outline: 2px solid var(--lav);
+      outline-offset: -3px;
+    }
+    .portfolio-ticker__label {
+      color: var(--lav);
+      font: 800 .7rem/1.35 Consolas, monospace;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+    .portfolio-ticker__context { flex: 1; font-size: .82rem; }
+    .portfolio-ticker__icon { margin-left: auto; color: var(--lav); }
+    .portfolio-ticker[open] .portfolio-ticker__icon { transform: rotate(180deg); }
+    .portfolio-ticker__body {
+      position: absolute;
+      inset: auto 0 100%;
+      max-height: 45vh;
+      overflow: auto;
+      overscroll-behavior: contain;
+      padding: 16px clamp(18px, 3vw, 48px);
+      border-top: 1px solid var(--line);
+      background: #080d20;
+      font-size: .9rem;
+      line-height: 1.6;
+    }
+    .portfolio-ticker__body p { max-width: 85ch; margin: 0; }
+    .portfolio-ticker__body p + p { margin-top: 10px; }
+    @media (max-width: 650px), (max-height: 550px) {
+      #cover { flex-direction: column; align-items: stretch; padding-bottom: calc(var(--footer) + 3px); }
+      .portfolio-ticker { position: relative; inset: auto; margin: auto 0 0; }
+      .portfolio-ticker summary { margin-top: 18px; }
+      .portfolio-ticker__body { position: static; }
+      .portfolio-ticker__context { display: none; }
+    }
   </style>
 </head>
 <body>
@@ -53,8 +106,19 @@
         <div class="eyebrow reveal">INFA 702 · Midterm Research Paper</div>
         <h1 class="reveal">Cambridge<br>Analytica</h1>
         <p class="subtitle reveal">How a five-dollar survey became a global privacy scandal</p>
-        <div class="byline reveal"><span><strong>Erika Hernandez</strong></span><span>INFA 702 · Data Privacy</span><span>Professor Quentin Covert</span></div>
+        <div class="byline reveal"><span><strong>Erika Hernandez</strong></span><span>INFA 702 · Introduction to Data Privacy</span><span>Dakota State University · Fall 2026</span><span>Professor Quentin Covert</span></div>
       </div>
+      <details class="portfolio-ticker">
+        <summary>
+          <span class="portfolio-ticker__label">Academic portfolio notice</span>
+          <span class="portfolio-ticker__context">Cambridge Analytica · INFA 702 Midterm Research Project</span>
+          <span class="portfolio-ticker__icon" aria-hidden="true">▲</span>
+        </summary>
+        <div class="portfolio-ticker__body" tabindex="0" role="region" aria-label="Full academic portfolio notice">
+          <p>This public website presents <em>Cambridge Analytica: How a Five-Dollar Survey Became a Global Privacy Scandal</em>, an academic case study created by Erika Hernandez for INFA 702: Introduction to Data Privacy at Dakota State University, Fall 2026. The Facebook–Cambridge Analytica scandal is discussed as the subject of academic research. The analysis, privacy-harm classifications, legal discussion, and recommendations illustrate my application of course concepts. They are not findings from an assessment performed for Facebook (now Meta), Cambridge Analytica, or any other organization.</p>
+          <p>You are welcome to view this project for learning and portfolio review. Please do not copy, adapt, or submit its analysis, wording, or presentation as your own coursework. Cite this project when discussing it and complete your own independent analysis for academic assignments. Third-party sources remain attributed to their respective authors.</p>
+        </div>
+      </details>
     </section>
 
     <section class="scene" id="introduction" data-title="Introduction">
@@ -212,9 +276,10 @@
       function move(d){if(locked)return;locked=true;set(current+d);setTimeout(()=>locked=false,650)}
       function open(){drawer.classList.add('open');drawer.setAttribute('aria-hidden','false')}function close(){drawer.classList.remove('open');drawer.setAttribute('aria-hidden','true')}
       document.getElementById('next').onclick=()=>move(1);document.getElementById('prev').onclick=()=>move(-1);document.getElementById('menuBtn').onclick=open;document.getElementById('closeMenu').onclick=close;drawer.onclick=e=>{if(e.target===drawer)close()};
-      addEventListener('keydown',e=>{if(['ArrowDown','PageDown',' '].includes(e.key)){e.preventDefault();move(1)}if(['ArrowUp','PageUp'].includes(e.key)){e.preventDefault();move(-1)}if(e.key==='Escape')close()});
+      addEventListener('keydown',e=>{if(e.target instanceof Element && e.target.closest('.portfolio-ticker'))return;if(['ArrowDown','PageDown',' '].includes(e.key)){e.preventDefault();move(1)}if(['ArrowUp','PageUp'].includes(e.key)){e.preventDefault();move(-1)}if(e.key==='Escape')close()});
       const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const i=scenes.indexOf(e.target);if(i>=0)set(i,false)}}),{root:book,threshold:.62});scenes.forEach(s=>io.observe(s));set(0,false);
     })();
   </script>
 </body>
 </html>
+
