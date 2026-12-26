@@ -1004,7 +1004,7 @@ body.landing #header,#titleBar,#navPanel{display:none!important}
 #utnav details a+a{border-top:1px solid #28404b}
 #utnav a:hover,#utnav summary:hover{color:#73ffcb}
 #banner{position:relative;display:flex!important;align-items:center;text-align:left;padding:0 6%;height:clamp(500px,74vh,810px);min-height:0}
-#banner:before,.utglobe{display:none!important}
+#banner:before,.utphoto{display:none!important}
 #banner .content{display:block!important;width:100%!important;padding:0!important;margin:0!important;transform:none!important;opacity:1!important;top:auto!important;left:auto!important}
 #banner .content>header{display:block;text-align:left;margin:0;max-width:590px;width:52%;opacity:1!important}
 #banner .content header h2{margin:.4em 0;font:700 clamp(40px,5vw,74px)/1.04 Arial,sans-serif;letter-spacing:-.05em;color:#fff}
@@ -1042,9 +1042,10 @@ body .utbtn:hover,#passwords button:hover{filter:brightness(1.13);border-color:#
 #utnav :focus-visible,.utbtn:focus-visible,#passwords :focus-visible{outline:3px solid #fff;outline-offset:3px}
 @media(max-width:980px){
 #utnav>a:not(.utbrand){display:none}
-body.landing #banner{height:auto!important;min-height:0!important;display:block!important;padding:18px 5% 32px!important;background:radial-gradient(ellipse at 50% 15%,#0a3940,transparent 57%),linear-gradient(#031119,#071423)!important}
+body.landing #banner{height:auto!important;min-height:0!important;display:block!important;padding:0 5% 32px!important;background:radial-gradient(ellipse at 50% 15%,#0a3940,transparent 57%),linear-gradient(#031119,#071423)!important}
 #banner .hero-orbit,#banner .crt-scan,#banner:after,#banner .glitch-title:before,#banner .glitch-title:after{display:none!important}
-#banner .utglobe{display:block!important;margin:0 auto;width:100%;max-width:460px;height:auto}
+#banner .utphoto{display:block!important;margin:0 -5.5556% 8px;mask-image:linear-gradient(black 83%,transparent);-webkit-mask-image:linear-gradient(black 83%,transparent)}
+#banner .utphoto img{display:block!important;width:100%;height:auto;max-height:min(36svh,340px);object-fit:contain}
 #banner .content{max-width:540px!important;margin:auto!important}
 #banner .content>header{width:100%!important;padding:0;background:none;backdrop-filter:none;text-align:center}
 #banner .content header h2{font-size:clamp(34px,10vw,50px);animation:none;text-wrap:balance;margin:12px auto}
@@ -1072,10 +1073,19 @@ body.landing #banner{height:auto!important;min-height:0!important;display:block!
 #grc-hub .ute-grc-card{height:auto}
 #grc-hub .ute-grc-card [hidden]{display:none!important}
 @media(max-width:980px){#banner .content>header{max-width:100%!important;padding:0!important}}
+#utnav .utbrand{display:flex;gap:12px;align-items:center;font:normal 14px/1.2 "Courier New",monospace;padding:0;min-width:0}
+#utnav .system-local-clock{white-space:normal;letter-spacing:.035em;color:#c2d8d3}
+#utnav .system-status-copy{min-width:0}
+@media(max-width:1100px){#utnav>a:not(.utbrand){display:none}}
+@media(max-width:540px){#utnav{padding:0 3%;gap:8px}#utnav .utbrand{gap:9px}#utnav summary{padding:10px;font-size:14px;white-space:nowrap}#utnav .system-local-clock{font-size:10px;line-height:1.2;text-wrap:balance}#utnav .system-status-label{font-size:12px}}
 </style></head>
 	<body class="is-preload landing">
 		<nav id="utnav" aria-label="Main">
-<a class="utbrand" href="#banner"><i></i> Utah Tech Experts</a>
+<a class="utbrand" aria-label="Utah Tech Experts home" href="#banner"><span class="system-status-dot" aria-hidden="true"></span>
+						<span class="system-status-copy">
+							<span class="system-status-label">SYSTEM ONLINE</span>
+							<time class="system-local-clock" aria-live="off">LOCAL TIME LOADING</time>
+						</span></a>
 <a href="#passwords">Passwords</a><a href="#ai-security-hub">AI security</a><a href="#grc-hub">GRC templates</a><a href="#research-archive">Research</a>
 <details><summary>Menu ☰</summary><div><a href="#banner">Home</a><a href="#one">About</a><a href="#two">Website development</a><a href="#three">Content & analytics</a><a href="#four">Business support</a><a href="#passwords">Password generator</a><a href="#resources">Cybersecurity reports</a><a href="#ai-learning">AI videos</a><a href="#five">Security news</a><a href="#ai-security-hub">AI security resources</a><a href="#grc-hub">GRC templates</a><a href="#risk-talk">Communicating risk</a><a href="#ute-privacy-title">Privacy laws</a><a href="#research-archive">PhD research</a><a href="mailto:utahtechexperts@gmail.com">Contact me</a></div></details></nav><div id="page-wrapper">
 
@@ -1122,10 +1132,7 @@ body.landing #banner{height:auto!important;min-height:0!important;display:block!
 			<!-- Banner -->
 				<section id="banner">
 					<div class="crt-scan" aria-hidden="true"></div>
-					<svg class="utglobe" aria-hidden="true" viewBox="0 0 380 180" fill="none">
-<defs><radialGradient id="ocean" cx=".28" cy=".23" r=".8"><stop stop-color="#1f9586"/><stop offset=".6" stop-color="#073d44"/><stop offset="1" stop-color="#02121d"/></radialGradient><filter id="shine" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="3"/></filter></defs>
-<g stroke="#60f9cc" stroke-width=".7"><circle cx="190" cy="90" r="78" fill="url(#ocean)"/><g transform="rotate(18 190 90)" opacity=".54"><ellipse cx="190" cy="90" rx="78.0" ry="78"/><ellipse cx="190" cy="90" rx="74.18240827102197" ry="78"/><ellipse cx="190" cy="90" rx="63.1033255612459" ry="78"/><ellipse cx="190" cy="90" rx="45.84724967881291" ry="78"/><ellipse cx="190" cy="90" rx="24.103325561245903" ry="78"/><ellipse cx="190" cy="26" rx="44.58699361921591" ry="6"/><ellipse cx="190" cy="42" rx="61.48170459575759" ry="6"/><ellipse cx="190" cy="58" rx="71.13367697511495" ry="6"/><ellipse cx="190" cy="74" rx="76.34133873596926" ry="6"/><ellipse cx="190" cy="90" rx="78.0" ry="6"/><ellipse cx="190" cy="106" rx="76.34133873596926" ry="6"/><ellipse cx="190" cy="122" rx="71.13367697511495" ry="6"/><ellipse cx="190" cy="138" rx="61.48170459575759" ry="6"/><ellipse cx="190" cy="154" rx="44.58699361921591" ry="6"/></g><path d="M12 115H68L112 71H170L211 112H277L308 81H368M35 50H95L158 113H204L251 66H346" opacity=".65"/>
-<ellipse cx="190" cy="90" rx="136" ry="31" transform="rotate(-18 190 90)" stroke="#aaffeb"/></g><circle cx="68" cy="115" r="6" fill="#2cffb3" filter="url(#shine)"/><circle cx="68" cy="115" r="2.7" fill="#dcfff8"/><circle cx="112" cy="71" r="6" fill="#2cffb3" filter="url(#shine)"/><circle cx="112" cy="71" r="2.7" fill="#dcfff8"/><circle cx="170" cy="71" r="6" fill="#2cffb3" filter="url(#shine)"/><circle cx="170" cy="71" r="2.7" fill="#dcfff8"/><circle cx="211" cy="112" r="6" fill="#2cffb3" filter="url(#shine)"/><circle cx="211" cy="112" r="2.7" fill="#dcfff8"/><circle cx="277" cy="112" r="6" fill="#2cffb3" filter="url(#shine)"/><circle cx="277" cy="112" r="2.7" fill="#dcfff8"/><circle cx="308" cy="81" r="6" fill="#2cffb3" filter="url(#shine)"/><circle cx="308" cy="81" r="2.7" fill="#dcfff8"/><circle cx="158" cy="113" r="6" fill="#2cffb3" filter="url(#shine)"/><circle cx="158" cy="113" r="2.7" fill="#dcfff8"/><circle cx="251" cy="66" r="6" fill="#2cffb3" filter="url(#shine)"/><circle cx="251" cy="66" r="2.7" fill="#dcfff8"/><circle cx="95" cy="50" r="6" fill="#2cffb3" filter="url(#shine)"/><circle cx="95" cy="50" r="2.7" fill="#dcfff8"/></svg><div class="hero-orbit" aria-hidden="true"></div>
+					<picture class="utphoto" aria-hidden="true"><source media="(max-width:980px)" srcset="images/ute-cyber-hero.png"><img alt="" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs="></picture><div class="hero-orbit" aria-hidden="true"></div>
 					<div class="content">
 						<header>
 							<span class="uttag">Practical security guides</span><h2 class="glitch-title" data-text="Security. AI. Governance.">Security. AI. Governance.</h2>
