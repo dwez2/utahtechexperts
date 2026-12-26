@@ -3,13 +3,13 @@
 	
 	This site it for company use
 -->
-<html>
+<html lang="en">
 	<head>
 		<title>Utah Tech Experts</title>
 		<!-- This is for the image on the title bar -->
 		<link rel="icon" href="images/logo.png" type="image/png">
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<meta name="description" content="A technology portfolio featuring IT support, website development, cybersecurity knowledge, and helpful security resources." />
 		<link rel="stylesheet" href="assets/css/main.css?v=guardian-11" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
@@ -989,9 +989,95 @@
 @media(max-width:900px){.ute-topic-band .ute-topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:420px){.ute-topic-band .ute-topic-grid{grid-template-columns:1fr}}
 </style>
-	</head>
+	<style>html{scroll-padding-top:80px;background:#101821;color:#e2edf3;font-family:Arial,sans-serif}
+body.landing{margin:0;padding:0!important}
+#page-wrapper{padding-top:64px!important}
+body.landing #header,#titleBar,#navPanel{display:none!important}
+#utnav,.utpanel,.ute-grc-card,#banner{box-sizing:border-box}
+#utnav *, .utpanel *, .ute-grc-card *,#banner *{box-sizing:border-box}
+#utnav{position:fixed;inset:0 0 auto;z-index:100000;background:#05151bf7;border-bottom:1px solid #295551;display:flex;align-items:center;gap:2vw;padding:0 5%;height:64px;font:500 16px/1.4 Arial,sans-serif}
+#utnav a,#utnav summary{color:#e7f6f6;text-decoration:none;border:0;padding:12px 0;display:block;cursor:pointer}
+#utnav .utbrand{margin-right:auto;font-weight:700;letter-spacing:-.025em;font-size:19px}
+.utbrand i{display:inline-block;width:9px;height:9px;border-radius:50%;background:#71ffd2;box-shadow:0 0 12px #54f6b4;margin-right:6px}
+#utnav summary{border:1px solid #396460;border-radius:9px;padding:10px 14px;color:#a6ffe5}
+#utnav details div{position:absolute;right:4%;top:60px;padding:8px 18px;background:#101f2b;border:1px solid #395862;border-radius:12px;width:min(92vw,320px);max-height:calc(100dvh - 80px);overflow:auto;box-shadow:0 16px 48px #0007}
+#utnav details a+a{border-top:1px solid #28404b}
+#utnav a:hover,#utnav summary:hover{color:#73ffcb}
+#banner{position:relative;display:flex!important;align-items:center;text-align:left;padding:0 6%;height:clamp(500px,74vh,810px);min-height:0}
+#banner:before,.utglobe{display:none!important}
+#banner .content{display:block!important;width:100%!important;padding:0!important;margin:0!important;transform:none!important;opacity:1!important;top:auto!important;left:auto!important}
+#banner .content>header{display:block;text-align:left;margin:0;max-width:590px;width:52%;opacity:1!important}
+#banner .content header h2{margin:.4em 0;font:700 clamp(40px,5vw,74px)/1.04 Arial,sans-serif;letter-spacing:-.05em;color:#fff}
+#banner .content header p{font:400 18px/1.55 Arial,sans-serif;color:#cde4ea;margin:0 0 22px}
+.utrow,#types,.genBtns,#toggles,.lengthLine{display:flex;gap:10px;flex-wrap:wrap}
+.uttag{color:#8df4d4;font:bold 13px/1.5 monospace;text-transform:uppercase;letter-spacing:.12em}
+.utpanel{display:grid;grid-template-columns:4fr 5fr;align-items:center;gap:5%;padding:clamp(32px,6vw,100px) max(5%,(100% - 1120px)/2);background:radial-gradient(ellipse at top left,#13353a,#0b1421 70%);text-align:left;color:#def0f2;font:16px/1.6 Arial,sans-serif}
+.utpanel h2{font:bold clamp(32px,4vw,52px)/1.06 Arial,sans-serif;margin:14px 0;letter-spacing:-.04em;color:white}
+.utpanel p{margin:0 0 1em}
+.utbox{min-width:0;padding:clamp(16px,3vw,32px);border:1px solid #375561;background:#142230;border-radius:18px}
+body .utbtn,#passwords button{display:inline-flex;align-items:center;justify-content:center;cursor:pointer;color:#052228!important;background:#8df4d4!important;box-shadow:none;min-height:46px;height:auto;border:1px solid transparent;border-radius:9px;font:600 16px/1.35 Arial,sans-serif;padding:11px 16px;white-space:normal;text-decoration:none;letter-spacing:0;text-transform:none}
+body .utbtn.alt,#passwords button:not([aria-pressed=true]):not(#copyPw){background:#0c1927!important;color:#deeff6!important;border-color:#45626f}
+body .utbtn:hover,#passwords button:hover{filter:brightness(1.13);border-color:#7dfcdf}
+#passwords button{flex:1;padding:9px 6px;font-size:15px}
+#passwords [hidden],#grc-hub [hidden]{display:none!important}
+.lengthLine{margin-top:20px;justify-content:space-between}
+#passwords label,#generatedLabel{font:600 16px/1.6 Arial,sans-serif;color:#fff;margin:0}
+#amount,#copyMsg,#modeTip{color:#94f6da}
+#pwLength{display:block;width:100%;height:44px;padding:0;appearance:auto;accent-color:#89fbd4;background:transparent;margin:0}
+#toggles{margin:6px 0 20px}
+#toggles button:before{content:'';width:34px;height:20px;border-radius:20px;background:radial-gradient(circle at 10px,#fff 6px,transparent 7px),#647889;margin-right:7px}
+#toggles button[aria-checked=true]:before{background:radial-gradient(circle at 24px,#073835 6px,transparent 7px),#89fbd4}
+#pwValue{display:block;white-space:pre-wrap;overflow-wrap:anywhere;padding:18px 10px;text-align:center;background:#07141d;color:#bcffea;border-radius:9px;margin:10px 0 16px;font:18px/1.45 monospace;user-select:all}
+#copyMsg,.utpanel small,#grc-hub small{display:block;font:14px/1.5 Arial,sans-serif;margin-top:8px;color:#bbd1de}
+#grc-hub .ute-grc-grid{align-items:start}
+#grc-hub .ute-grc-card{min-width:0;padding:clamp(18px,3vw,32px);border-radius:15px;display:block;line-height:1.55}
+#grc-hub .ute-grc-card h3,#risk-talk h3{font:600 25px/1.25 Arial,sans-serif;margin:14px 0;color:white}
+#grc-hub details{margin-top:16px}
+#grc-hub label{display:block;font:600 16px/1.5 Arial,sans-serif;color:#fff;margin:20px 0}
+#grc-hub textarea{display:block;background:#091521;color:#fff;padding:12px;border:1px solid #557484;margin-top:8px;border-radius:8px;width:100%;font:16px/1.4 Arial,sans-serif;resize:vertical}
+.ai-resource-list a>span{display:block;color:#b9cddd;line-height:1.5;margin:4px 0 14px}
+.ai-resource-list a,#risk-talk a{color:#91f4d8}
+#grc-hub,#ai-security-hub{overflow-wrap:anywhere}
+#utjump{margin-bottom:1rem}
+#utnav :focus-visible,.utbtn:focus-visible,#passwords :focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media(max-width:980px){
+#utnav>a:not(.utbrand){display:none}
+body.landing #banner{height:auto!important;min-height:0!important;display:block!important;padding:18px 5% 32px!important;background:radial-gradient(ellipse at 50% 15%,#0a3940,transparent 57%),linear-gradient(#031119,#071423)!important}
+#banner .hero-orbit,#banner .crt-scan,#banner:after,#banner .glitch-title:before,#banner .glitch-title:after{display:none!important}
+#banner .utglobe{display:block!important;margin:0 auto;width:100%;max-width:460px;height:auto}
+#banner .content{max-width:540px!important;margin:auto!important}
+#banner .content>header{width:100%!important;padding:0;background:none;backdrop-filter:none;text-align:center}
+#banner .content header h2{font-size:clamp(34px,10vw,50px);animation:none;text-wrap:balance;margin:12px auto}
+#banner .content header p{font-size:16px}
+#banner .utrow{justify-content:center}
+#banner .utbtn{font-size:14px;padding:10px}
+#passwords{grid-template-columns:minmax(0,1fr);gap:24px}
+#page-wrapper .container{max-width:92vw}
+#page-wrapper img,#page-wrapper iframe{max-width:100%}
+#page-wrapper .button{white-space:normal;line-height:1.4;height:auto;min-height:44px;padding:12px}
+#page-wrapper .ai-hub-grid,#page-wrapper .ute-grc-grid{grid-template-columns:minmax(0,1fr)}
+#page-wrapper .ai-hub-card,#page-wrapper .research-archive-inner{min-width:0;overflow-wrap:anywhere}
+#page-wrapper .research-archive-inner{flex-wrap:wrap}
+}
+@media(max-width:420px){
+#types,.genBtns,#toggles{gap:5px}
+#passwords button{font-size:14px;padding:8px 4px}
+#utnav .utbrand{font-size:17px}
+}
+.ute-topic-grid{margin-inline:auto}
+#utnav summary::-webkit-details-marker{display:none}
+#utnav summary:before,#utnav summary:after{display:none}
+#banner .content>header{position:static!important;transform:none!important}
+#banner .utrow{margin-top:1rem}
+#grc-hub .ute-grc-card{height:auto}
+#grc-hub .ute-grc-card [hidden]{display:none!important}
+@media(max-width:980px){#banner .content>header{max-width:100%!important;padding:0!important}}
+</style></head>
 	<body class="is-preload landing">
-		<div id="page-wrapper">
+		<nav id="utnav" aria-label="Main">
+<a class="utbrand" href="#banner"><i></i> Utah Tech Experts</a>
+<a href="#passwords">Passwords</a><a href="#ai-security-hub">AI security</a><a href="#grc-hub">GRC templates</a><a href="#research-archive">Research</a>
+<details><summary>Menu ☰</summary><div><a href="#banner">Home</a><a href="#one">About</a><a href="#two">Website development</a><a href="#three">Content & analytics</a><a href="#four">Business support</a><a href="#passwords">Password generator</a><a href="#resources">Cybersecurity reports</a><a href="#ai-learning">AI videos</a><a href="#five">Security news</a><a href="#ai-security-hub">AI security resources</a><a href="#grc-hub">GRC templates</a><a href="#risk-talk">Communicating risk</a><a href="#ute-privacy-title">Privacy laws</a><a href="#research-archive">PhD research</a><a href="mailto:utahtechexperts@gmail.com">Contact me</a></div></details></nav><div id="page-wrapper">
 
 			<!-- Header -->
 				<header id="header">
@@ -1036,11 +1122,14 @@
 			<!-- Banner -->
 				<section id="banner">
 					<div class="crt-scan" aria-hidden="true"></div>
-					<div class="hero-orbit" aria-hidden="true"></div>
+					<svg class="utglobe" aria-hidden="true" viewBox="0 0 380 180" fill="none">
+<defs><radialGradient id="ocean" cx=".28" cy=".23" r=".8"><stop stop-color="#1f9586"/><stop offset=".6" stop-color="#073d44"/><stop offset="1" stop-color="#02121d"/></radialGradient><filter id="shine" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="3"/></filter></defs>
+<g stroke="#60f9cc" stroke-width=".7"><circle cx="190" cy="90" r="78" fill="url(#ocean)"/><g transform="rotate(18 190 90)" opacity=".54"><ellipse cx="190" cy="90" rx="78.0" ry="78"/><ellipse cx="190" cy="90" rx="74.18240827102197" ry="78"/><ellipse cx="190" cy="90" rx="63.1033255612459" ry="78"/><ellipse cx="190" cy="90" rx="45.84724967881291" ry="78"/><ellipse cx="190" cy="90" rx="24.103325561245903" ry="78"/><ellipse cx="190" cy="26" rx="44.58699361921591" ry="6"/><ellipse cx="190" cy="42" rx="61.48170459575759" ry="6"/><ellipse cx="190" cy="58" rx="71.13367697511495" ry="6"/><ellipse cx="190" cy="74" rx="76.34133873596926" ry="6"/><ellipse cx="190" cy="90" rx="78.0" ry="6"/><ellipse cx="190" cy="106" rx="76.34133873596926" ry="6"/><ellipse cx="190" cy="122" rx="71.13367697511495" ry="6"/><ellipse cx="190" cy="138" rx="61.48170459575759" ry="6"/><ellipse cx="190" cy="154" rx="44.58699361921591" ry="6"/></g><path d="M12 115H68L112 71H170L211 112H277L308 81H368M35 50H95L158 113H204L251 66H346" opacity=".65"/>
+<ellipse cx="190" cy="90" rx="136" ry="31" transform="rotate(-18 190 90)" stroke="#aaffeb"/></g><circle cx="68" cy="115" r="6" fill="#2cffb3" filter="url(#shine)"/><circle cx="68" cy="115" r="2.7" fill="#dcfff8"/><circle cx="112" cy="71" r="6" fill="#2cffb3" filter="url(#shine)"/><circle cx="112" cy="71" r="2.7" fill="#dcfff8"/><circle cx="170" cy="71" r="6" fill="#2cffb3" filter="url(#shine)"/><circle cx="170" cy="71" r="2.7" fill="#dcfff8"/><circle cx="211" cy="112" r="6" fill="#2cffb3" filter="url(#shine)"/><circle cx="211" cy="112" r="2.7" fill="#dcfff8"/><circle cx="277" cy="112" r="6" fill="#2cffb3" filter="url(#shine)"/><circle cx="277" cy="112" r="2.7" fill="#dcfff8"/><circle cx="308" cy="81" r="6" fill="#2cffb3" filter="url(#shine)"/><circle cx="308" cy="81" r="2.7" fill="#dcfff8"/><circle cx="158" cy="113" r="6" fill="#2cffb3" filter="url(#shine)"/><circle cx="158" cy="113" r="2.7" fill="#dcfff8"/><circle cx="251" cy="66" r="6" fill="#2cffb3" filter="url(#shine)"/><circle cx="251" cy="66" r="2.7" fill="#dcfff8"/><circle cx="95" cy="50" r="6" fill="#2cffb3" filter="url(#shine)"/><circle cx="95" cy="50" r="2.7" fill="#dcfff8"/></svg><div class="hero-orbit" aria-hidden="true"></div>
 					<div class="content">
 						<header>
-							<h2 class="glitch-title" data-text="Security. AI. Governance.">Security. AI. Governance.</h2>
-							<p>Learn how to secure systems, use AI responsibly, and make better decisions about risk. Explore guides, videos, and practical examples you can use in class or at work.</p>
+							<span class="uttag">Practical security guides</span><h2 class="glitch-title" data-text="Security. AI. Governance.">Security. AI. Governance.</h2>
+							<p>Learn how to secure systems, use AI responsibly, and make better decisions about risk. Explore guides, videos, and practical examples you can use in class or at work.</p><div class="utrow"><a class="utbtn" href="#grc-hub">GRC templates</a><a class="utbtn alt" href="#passwords">Password tool</a></div>
 						</header>
 					</div>
 					
@@ -1162,7 +1251,13 @@
 				</section>
 
 			<!-- Downloadable Cybersecurity Resources -->
-				<section id="resources" class="wrapper style1 special fade-up">
+				<section id="passwords" class="utpanel"><div><span class="uttag">Security tools / 01</span><h2>Password generator</h2><p>Use a different password for every account. Save it in a trusted password manager and turn on multifactor authentication.</p><p id="modeTip"></p><small>Generated on this device. This tool doesn’t store or send your password. Copying puts it on your clipboard.</small></div><div class="utbox">
+ <div id="types" role="group" aria-label="Password type"><button type="button">Random</button><button type="button">Memorable</button><button type="button">PIN</button></div>
+ <div class="lengthLine"><label for="pwLength" id="unit"></label><output for="pwLength" id="amount"></output></div>
+ <input id="pwLength" type="range" min="16" max="64" value="20">
+ <div id="toggles"><button type="button" role="switch" aria-checked="true" id="digits">Numbers</button><button type="button" role="switch" aria-checked="true" id="marks">Symbols</button></div>
+ <span id="generatedLabel"></span><code id="pwValue" tabindex="0" aria-labelledby="generatedLabel"></code>
+ <div class="genBtns"><button type="button" id="copyPw">Copy</button><button type="button" id="makePw">Refresh</button><button type="button" id="clearPw">Clear</button></div><span role="status" id="copyMsg"></span></div></section><section id="resources" class="wrapper style1 special fade-up">
 					<div class="container">
 						<header class="major">
 							<h2>Helpful Cybersecurity Information &amp; Reports</h2>
@@ -1326,7 +1421,7 @@
 							<article class="ai-hub-card">
 								<span class="icon solid alt major fa-balance-scale"></span>
 								<h3>AI Risk &amp; Governance</h3>
-								<p>Frameworks and reports for identifying AI risks, measuring readiness, and making responsible decisions.</p>
+								<p>Frameworks and reports for identifying AI risks, measuring readiness, and making responsible decisions.</p><a class="utbtn" href="#ai-plan" id="utjump">Try the AI governance template →</a>
 								<ul class="ai-resource-list">
 									<li><a href="https://airisk.mit.edu/" target="_blank" rel="noopener noreferrer"><strong>MIT AI Risk Repository</strong><span>Explore causal and domain taxonomies of AI risks.</span></a></li>
 									<li><a href="https://airc.nist.gov/airmf-resources/airmf/" target="_blank" rel="noopener noreferrer"><strong>NIST AI Risk Management Framework</strong><span>Govern, map, measure, and manage trustworthy AI.</span></a></li>
@@ -1424,15 +1519,19 @@
     <header class="major">
       <span class="hub-eyebrow">Governance · Risk · Compliance</span>
       <h2 id="grc-title">Cybersecurity Risk &amp; GRC Resource Hub</h2>
-      <p class="resource-intro">A field guide for assessing risk, documenting controls, and preparing for disruptions. Each resource includes a practical way to use it.</p>
+      <p class="resource-intro">Choose a template to see how a fictional support team reviews an AI assistant. Follow the examples, write your own plan and download an editable copy.</p>
     </header>
     <div class="ai-hub-grid ute-grc-grid">
-    <article class="ai-hub-card ute-grc-card"><span class="hub-eyebrow" aria-hidden="true">01</span><h3>Risk assessment &amp; governance</h3><p>Separate the risk decision from the technical finding.</p><ul class="ai-resource-list"><li><a href="https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-30r1.pdf"><strong>NIST SP 800-30 Rev. 1 · Risk Assessment (PDF)</strong><span>Identify threats, estimate likelihood and impact, and document uncertainty.</span></a></li><li><a href="https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-37r2.pdf"><strong>NIST SP 800-37 Rev. 2 · Risk Management Framework (PDF)</strong><span>See how control selection, assessment, authorization, and monitoring fit into a system lifecycle.</span></a></li><li><a href="https://www.nist.gov/cyberframework"><strong>NIST Cybersecurity Framework 2.0</strong><span>Use its cybersecurity outcomes to discuss priorities and ownership with leadership.</span></a></li></ul></article>
+    <article id="ai-plan" class="ai-hub-card ute-grc-card"><span class="hub-eyebrow" aria-hidden="true">01</span><h3>Risk assessment &amp; governance</h3><p>Separate the risk decision from the technical finding.</p><ul class="ai-resource-list"><li><a href="https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-30r1.pdf"><strong>NIST SP 800-30 Rev. 1 · Risk Assessment (PDF)</strong><span>Identify threats, estimate likelihood and impact, and document uncertainty.</span></a></li><li><a href="https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-37r2.pdf"><strong>NIST SP 800-37 Rev. 2 · Risk Management Framework (PDF)</strong><span>See how control selection, assessment, authorization, and monitoring fit into a system lifecycle.</span></a></li><li><a href="https://www.nist.gov/cyberframework"><strong>NIST Cybersecurity Framework 2.0</strong><span>Use its cybersecurity outcomes to discuss priorities and ownership with leadership.</span></a></li></ul></article>
 <article class="ai-hub-card ute-grc-card"><span class="hub-eyebrow" aria-hidden="true">02</span><h3>Controls, policy &amp; audit</h3><p>Make requirements actionable and show how they are met.</p><ul class="ai-resource-list"><li><a href="https://www.cisecurity.org/controls/v8-1"><strong>CIS Critical Security Controls v8.1</strong><span>Prioritize safeguards and identify what evidence would show they are working. Publisher access to the guide.</span></a></li><li><a href="https://www.cisecurity.org/-/media/project/cisecurity/cisecurity/data/media/files/uploads/2019/08/NCSR-SANS-Policy-Templates.pdf"><strong>NCSR / SANS Policy Template Guide (PDF)</strong><span>Use this 2019 mapping as historical reference. Check current framework mappings before applying it.</span></a></li><li><a href="https://www.cisecurity.org/controls/policy-templates"><strong>CIS Controls v8.1 Policy Templates</strong><span>Adapt an Implementation Group 1 template by specifying ownership, review frequency, and evidence.</span></a></li></ul></article>
 <article class="ai-hub-card ute-grc-card"><span class="hub-eyebrow" aria-hidden="true">03</span><h3>Privacy &amp; compliance</h3><p>Identify which obligations apply before deciding how to demonstrate compliance.</p><ul class="ai-resource-list"><li><a href="https://www.oag.ca.gov/privacy/ccpa"><strong>California Attorney General · CCPA</strong><span>Start with the state’s overview of California consumer privacy rights.</span></a></li><li><a href="https://gdpr.eu/what-is-gdpr/"><strong>GDPR.eu · GDPR explainer</strong><span>Read a plain-language introduction before consulting the regulation itself.</span></a></li><li><a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj"><strong>EUR-Lex · Official GDPR text</strong><span>Read the source regulation for definitions and specific obligations.</span></a></li></ul></article>
 <article class="ai-hub-card ute-grc-card"><span class="hub-eyebrow" aria-hidden="true">04</span><h3>Continuity &amp; resilience</h3><p>Plan for disruption and practice making decisions under pressure.</p><ul class="ai-resource-list"><li><a href="https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors"><strong>CISA Critical Infrastructure Sectors</strong><span>Explore which services and dependencies matter in your sector.</span></a></li><li><a href="https://www.cisa.gov/resources-tools/services/cisa-tabletop-exercise-packages"><strong>CISA Tabletop Exercise Packages</strong><span>Use a scenario to test roles, escalation, communications, and recovery decisions.</span></a></li></ul></article>
     </div>
-    <article class="ai-hub-card ute-grc-case">
+    <article id="risk-talk" class="ai-hub-card ute-grc-case"><span class="uttag">Case study / Communication</span><h3>Who needs to hear the warning?</h3>
+<p>In NPR’s account of the Columbia disaster, a piece of foam struck the shuttle during launch. How did the team decide what that meant for the crew? As you read, notice who had information and who could act on it.</p>
+<a href="https://www.npr.org/transcripts/527052122">Read NPR’s transcript: When the Space Shuttle Didn’t Come Home ↗</a>
+<details><summary>See how I’d communicate an AI risk at work</summary><p>“We found customer details in an AI draft. We don’t yet know who could see them. I recommend pausing the pilot now. Can the support director confirm the pause by noon? Security will check access logs and report back at 2 p.m.”</p><strong>Try it:</strong> State what you know, what’s uncertain, who needs to decide and when you’ll follow up.</details></article>
+<article class="ai-hub-card ute-grc-case">
       <span class="hub-eyebrow">Healthcare · Practical tool</span>
       <h3>Security Risk Assessment (SRA) Tool</h3>
       <p>HealthIT.gov’s tool helps small and midsize healthcare practices and their business associates assess and document risks to electronic protected health information. Use it to identify gaps, then assign owners and track fixes. Completing the tool does not establish HIPAA compliance.</p>
@@ -1831,5 +1930,115 @@
 				}());
 			</script>
 
-	</body>
+	<script>(()=>{const $=id=>document.getElementById(id);
+const words=Array.from(new Set(('acorn amber anchor apple apron arch arrow ash atlas autumn badge bag bamboo banana barn basil basket beach bear bell berry birch bird blaze blue boat book boot bottle bowl box breeze brick bridge brook brush bubble cabin cactus cake camel camp candle canyon cape carrot castle cedar chalk cherry chest cloud clover coast cocoa coffee comet coral crane creek crown crystal cube cup daisy dance dawn deer delta desert dew diamond dolphin door dove dream drum dune eagle earth echo elm ember emerald engine falcon feather fern field fire fish flame flower flute foam forest fox frost fruit garden gate gem ghost ginger glass globe gold grape grass green guitar harbor hat hawk hazel hill honey horse house ice island ivy jacket jade jazz jelly jewel kite kiwi lake lamp leaf lemon light lily lime lion lotus maple marble meadow melon mint mist moon moss mountain mouse music navy nest night north oak ocean olive orange orchid otter owl palm panda paper park peach pear pebble pencil piano pine pink planet plum pond pool poppy porch prism pulse purple quartz rabbit rain raven reed reef river rock rose ruby sail sand seed shadow shell shore silver sky slate snow soap solar spark spring star stone storm sun swift table tea tiger toast torch tower trail tree tulip turtle valley violet wave west wheel willow wind wing winter wolf wood yellow zebra almond alpaca ant aqua art axe balloon barley bat beam bee blanket bolt bread butter cable camera candy canyon cat cello chair cheese chili cinnamon clock coat cookie cotton crow dancer disk dog dragon duck dust dusk east elk fairy farm fig finch flag flash flood fog giant goat grape harp heart heron ink iron key koala ladder laser lava lighthouse mango metal mirror noodle peach pepper pickle pillow plum pocket polar pond pony pumpkin puzzle quilt radar radio ribbon robot rocket saddle seal shark sheep shoe silk smile snail song south spoon square squirrel steel sugar summer sunset tent tide train trumpet van velvet vine whale window yard yogurt').split(' ')));
+function pick(pool){
+ const n=new Uint32Array(1),max=4294967296-4294967296%pool.length;
+ do{crypto.getRandomValues(n)}while(n[0]>=max);
+ return pool[n[0]%pool.length];
+}
+function generate(mode,len,numbers,symbols){
+ if(mode===2)return Array.from({length:len},()=>pick('0123456789')).join('');
+ if(mode===1)return Array.from({length:len},()=>pick(words)).join('-');
+ const sets=['ABCDEFGHIJKLMNOPQRSTUVWXYZ','abcdefghijklmnopqrstuvwxyz'];
+ if(numbers)sets.push('0123456789');
+ if(symbols)sets.push('!@#$%^&*()-_=+[]{}:,.?~');
+ const pool=sets.join('');
+ let value;
+ do{value=Array.from({length:len},()=>pick(pool)).join('')}
+ while(!sets.every(set=>Array.from(value).some(c=>set.includes(c))));
+ return value;
+}
+ const modes=Array.from($('types').children),slider=$('pwLength'),out=$('pwValue'),copy=$('copyPw'),clear=$('clearPw'),msg=$('copyMsg');
+ const config=[
+ [16,64,20,'Characters','password','Random is my default for a password manager. Keep both switches on unless the site limits what you can use.'],
+ [8,12,9,'Words','passphrase','Memorable uses unrelated words joined by hyphens. Picture them in a story to help you remember the sequence.'],
+ [4,12,6,'Digits','PIN','Use a PIN only where a numeric code is required. Choose the longest length the device accepts. Never reuse a banking PIN.']];
+ let mode=0,numbers=true,symbols=true;
+ function wipe(){out.textContent='Cleared';copy.disabled=clear.disabled=true;msg.textContent=''}
+ function make(user=true){
+ wipe();const len=Number(slider.value);config[mode][2]=len;$('amount').textContent=len;
+ try{out.textContent=generate(mode,len,numbers,symbols)}
+ catch{msg.textContent='Secure generation unavailable. Use your password manager instead.';return}
+ copy.disabled=clear.disabled=false;
+ 
+ }
+ function choose(i,user=true){
+ mode=i;const [min,max,value,unit,name,tip]=config[i];
+ modes.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+ $('unit').textContent=unit;$('generatedLabel').textContent='Generated '+name;
+ $('modeTip').textContent=tip;$('toggles').hidden=i!==0;
+ slider.min=min;slider.max=max;slider.value=value;make(user);
+ }
+ modes.forEach((b,i)=>b.onclick=()=>choose(i));
+ slider.oninput=()=>make();$('makePw').onclick=()=>make();
+ $('digits').onclick=()=>{numbers=!numbers;$('digits').setAttribute('aria-checked',String(numbers));make()};
+ $('marks').onclick=()=>{symbols=!symbols;$('marks').setAttribute('aria-checked',String(symbols));make()};
+ clear.onclick=()=>{wipe();msg.textContent=('Cleared from the page. Your clipboard is separate.')};
+ copy.onclick=async()=>{
+ const value=out.textContent;
+ try{await navigator.clipboard.writeText(value);if(value!==out.textContent)return;msg.textContent='Copied. Save it in your password manager.'}
+ catch{if(value!==out.textContent)return;const range=document.createRange();range.selectNodeContents(out);const sel=window.getSelection();sel.removeAllRanges();sel.addRange(range);msg.textContent='Selected. Use your device’s Copy command.'}
+
+ };
+ choose(0,false);
+const menu=document.querySelector('#utnav details');
+document.addEventListener('click',e=>{if(!menu.contains(e.target)||e.target.closest('a'))menu.open=false});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.open){menu.open=false;menu.querySelector('summary').focus()}});
+const plans=[
+['AI governance review','Should we approve this AI tool?',
+['Govern · Who owns the tool and approves its use?','Support lead owns DraftAssist v1. Security and privacy leads must sign off before rollout.'],
+['Map · What can staff use it for?','Draft public FAQ replies in the company workspace. No customer records, credentials or automatic sending.'],
+['Measure · What could go wrong? How will you test it?','Incorrect refund advice could cost customers money. Check 30 fictional questions against policy; require zero incorrect refund terms.'],
+['Manage · Decision, safeguards and remaining risks','Pilot with fictional data only. Agents check every answer. Pause on any policy error; unusual questions may still be missed.'],
+['Who reviews it again, and when?','Support lead reviews results in 30 days or before any change to the model or data.']],
+['Policy & audit checklist','Can we prove the policy works?',
+['Policy rule and scope','Only trained support staff can use the approved assistant. No direct sending.'],
+['Control and owner','IT restricts access to the support group and disables auto-send.'],
+['Test and frequency','Monthly, IT compares the access list to the training roster and checks sending settings.'],
+['Evidence and result','Dated access report and settings record. One untrained user found.'],
+['Correction and retest','IT removes access today. Security verifies removal tomorrow and records the result.']],
+['Privacy review','Where does the information go?',
+['Purpose and minimum data','Answer common questions using public FAQ text. Exclude names, emails and ticket histories.'],
+['Data flow and access','Agent enters a fictional question in DraftAssist. Check who at the vendor can read prompts and logs.'],
+['Retention, deletion and training','Ask for written retention terms, deletion steps and confirmation that prompts are excluded from model training.'],
+['Which requirements need review?','Privacy lead checks applicable laws, client contracts and internal data rules before any customer use.'],
+['Decision and next step','Keep customer data out. Reassess after the privacy lead verifies vendor terms and deletion tests.']],
+['Continuity plan','What if the assistant goes offline?',
+['Critical service and trigger','Support replies must continue. Switch to manual replies after 10 minutes of downtime or immediately for unsafe output.'],
+['Recovery goals','Resume manual replies within 15 minutes. Keep all incoming tickets in the separate ticket system.'],
+['Fallback and owner','Shift lead assigns agents to the approved FAQ library. Escalate exceptions to a supervisor.'],
+['Communication and escalation','Notify support and IT in the incident channel. Update staff every 30 minutes until resolved.'],
+['Restore and test','IT tests sample replies. Shift lead approves restart and reconciles the queue. Run a quarterly practice outage.']]];
+document.querySelectorAll('.ute-grc-card').forEach((card,i)=>{
+ const [name,prompt,...rows]=plans[i],links=card.querySelector('ul'),refs=document.createElement('details');
+ refs.innerHTML='<summary>Guides &amp; references</summary>';refs.append(links);card.append(refs);
+ const front=document.createElement('div'),back=document.createElement('div');
+ front.append(...card.childNodes);
+ const open=document.createElement('button');open.className='utbtn';open.textContent=name+' →';front.insertBefore(open,refs);
+ back.hidden=true;
+ back.innerHTML='<button class="utbtn alt">← Back to card</button><h3>'+name+'</h3><p>'+prompt+'</p><small>Use non-sensitive examples. Drafts disappear on reload. This worksheet is a starting point, not a compliance determination.</small>';
+ rows.forEach(([label,hint],n)=>{
+ const l=document.createElement('label');l.textContent=(n+1)+'. '+label;
+ const ex=document.createElement('small');ex.textContent='Example: '+hint;
+ const field=document.createElement('textarea');field.rows=2;field.autocomplete='off';field.placeholder='Your answer';l.append(ex,field);back.append(l);
+ });
+ const dl=document.createElement('button');dl.className='utbtn';dl.textContent='Download worksheet ↓';
+ const info=document.createElement('small');info.textContent='Editable text file · Includes your entries and separate examples. Leave fields empty for a blank worksheet.';
+ back.append(dl,info);card.append(front,back);
+ dl.onclick=()=>{
+ const inputs=back.querySelectorAll('textarea');
+ const doc=[name,prompt,...rows.map(([q],j)=>q+'\n'+(inputs[j].value.trim()||'_________________________')),'EXAMPLE ONLY · Fictional support team',...rows.map(([q,a])=>q+'\n'+a)].join('\n\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([doc],{type:'text/plain;charset=utf-8'}));a.download='UTE-'+name.replace(/[^a-z]+/gi,'-')+'.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000)
+ };
+ function flip(show){
+ front.hidden=show;back.hidden=!show;
+ const face=show?back:front;
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches)face.animate([{transform:'perspective(900px) rotateY(-65deg)',opacity:.2},{transform:'none',opacity:1}],{duration:300});
+ (show?back.querySelector('button'):open).focus({preventScroll:true});card.scrollIntoView({block:'start'})
+ }
+ open.onclick=()=>flip(true);back.querySelector('button').onclick=()=>flip(false);
+ if(!i)$('utjump').onclick=e=>{e.preventDefault();flip(true)}
+});
+})();</script></body>
 </html>
